@@ -9,7 +9,7 @@
 Zero-dependency, worker-safe Telegram Bot API client, registry, dispatcher, middleware, conversations, and in-memory testing kit (`./testing`). Ideal for Bun and Cloudflare Workers where `grammy`/`telegraf` are heavier or Node-oriented.
 
 ## Publish checklist
-- [ ] Add `license` (`MIT`), `keywords`, `homepage`, and `description` in `tools/publish-prep.mjs`.
+- [ ] Add `license` (`Apache-2.0`), `keywords`, `homepage`, and `description` in `tools/publish-prep.mjs`.
 - [ ] Copy `packages/bot-core/README.md` into the staged package.
 - [ ] Emit `dist/*.js` + `dist/*.d.ts` for both `.` and `./testing` exports so Node + tsc consumers work out of the box alongside Bun.
 - [ ] Document `grammy`/`telegraf` differences and migration notes in `README.md`.
