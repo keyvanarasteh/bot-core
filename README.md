@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/cover.png" alt="@tgstack/bot-core" width="100%" />
 </p>
-<!-- COVER_IMAGE_PROMPT: Minimalist modern dark tech banner (16:9, 1600x900) for @tgstack/bot-core: modular glowing teal and indigo neural pipeline nodes routing Telegram webhook packets through middleware rings, deep slate #0B0F17 background, clean architectural vector style, high contrast, no cluttered text -->
+<!-- COVER_IMAGE_PROMPT: Apple-style minimalist product hero cover (16:9, 1600x900) on a clean #F5F5F7 off-white background: centered bold tight-tracked SF Pro sans-serif title "@tgstack/bot-core" in #1D1D1F with subtle #86868B subtitle "Zero-dependency Telegram bot framework", and below it a refined minimalist vector diagram of three connected precision nodes and a paper-plane glyph in #0071E3 Apple blue and #D2D2D7 hairlines, generous whitespace -->
 
 # @tgstack/bot-core
 
